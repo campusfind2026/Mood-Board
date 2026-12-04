@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MoodBoard - Your Mood Space</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>🌈 MoodBoard</h1>
+        <p class="subtitle">Choose your mood. Find your moment.</p>
+
+        <h2>How are you feeling today?</h2>
+
+        <div class="mood-buttons">
+            <button onclick="showMood('Happy')">😊 Happy</button>
+            <button onclick="showMood('Bored')">😴 Bored</button>
+            <button onclick="showMood('Relaxed')">🌿 Relaxed</button>
+            <button onclick="showMood('Focused')">🎯 Focused</button>
+            <button onclick="showMood('Energetic')">⚡ Energetic</button>
+        </div>
+
+        <div id="suggestion">
+            <p>Your activity suggestion will appear here!</p>
+        </div>
+
+        <button id="saveButton" onclick="saveFavourite()">❤️ Save Favourite</button>
+
+        <h2>My Favourite Ideas</h2>
+        <ul id="favourites"></ul>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
